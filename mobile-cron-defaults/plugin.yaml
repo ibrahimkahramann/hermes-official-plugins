@@ -1,0 +1,6 @@
+name: mobile-cron-defaults
+version: "1.0.0"
+description: Add push to scheduled tasks created from mobile chats.
+author: Local
+provides_hooks:
+  - pre_tool_call
